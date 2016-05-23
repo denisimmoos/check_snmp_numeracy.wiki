@@ -17,3 +17,7 @@ Example: Multiplication and average
 * There have to ba as may #oidX#-wildcards as there are OID's
 * #oidX#-wildcards  can be usde multiple times. Example: -–calc='( #oid0# *(#oid0#/2))'
 * if there is no option --calc an average will be calculated automatically.
+
+# ;)
+
+Nowadays [graphite](http://graphite.wikidot.com/) will probably do a better job than my script  ...
